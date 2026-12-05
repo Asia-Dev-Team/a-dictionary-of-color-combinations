@@ -1,10 +1,10 @@
-# A Dictionary of Color Combinations — Sanzo Wada's
+# A Dictionary of Color Combinations — AI Agent Skill
 
-[![A Dictionary of Color Combinations](docs/og-image.png)](https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html)
+[![AI Agent Skill — A Dictionary of Color Combinations](docs/og-image.png)](#install-the-skill)
 
-348 color combinations (2, 3 and 4 colors) from Sanzo Wada's *A Dictionary of Color Combinations*, packaged as an **agent skill** plus a **visual gallery**.
+**An AI agent skill** that gives Claude and other AI agents Sanzo Wada's *A Dictionary of Color Combinations*: 348 palettes of 2, 3 and 4 colors. Ask your agent for colors — it picks a palette from the dictionary, names every color with its HEX, assigns roles, checks contrast and outputs the format you need.
 
-**Gallery:** https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html
+Visual companion for humans: [the gallery](https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html).
 
 ## Install the skill
 
