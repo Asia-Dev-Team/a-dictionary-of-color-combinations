@@ -1,34 +1,38 @@
 # A Dictionary of Color Combinations — Sanzo Wada's
 
-[![A Dictionary of Color Combinations](og-image.png)](https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html)
+[![A Dictionary of Color Combinations](docs/og-image.png)](https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html)
 
 348 color combinations (2, 3 and 4 colors) from Sanzo Wada's *A Dictionary of Color Combinations*, packaged as an **agent skill** plus a **visual gallery**.
 
 **Gallery:** https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html
 
-## What's inside
+## Install the skill
 
-| File | Purpose |
-|---|---|
-| `SKILL.md` | Instructions for the agent: how to pick, combine and deliver colors |
-| `colors.md` | Index of all 159 colors: name, HEX, and the combinations each appears in |
-| `set-01.md` … `set-10.md` | The 348 combinations, numbered #1–#348, colors in original order (left → right) |
-| `index.html`, `favicon.svg`, `apple-touch-icon.png`, `og-image.png` | Site root redirect, icons and link preview image for the gallery |
-| `gallery.html` | Standalone page: search by number, name or HEX, filter by color count, find combinations nearest to any color, click a swatch to copy its HEX |
-
-The agent reads only `SKILL.md` up front and opens the color index or a single set on demand, so the full dictionary never has to sit in context.
-
-## Install
+Only the skill folder is installed — nothing from the website.
 
 **Claude Code** (personal skill, available in all projects):
 
 ```bash
-git clone https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations.git ~/.claude/skills/a-dictionary-of-color-combinations
+curl -fsSL -o skill.zip https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations/releases/latest/download/a-dictionary-of-color-combinations.zip && unzip -o skill.zip -d ~/.claude/skills && rm skill.zip
 ```
 
-Start a new session — the skill loads at session start. Invoke it explicitly with `/a-dictionary-of-color-combinations`, or just ask for colors.
+Start a new session — skills load at session start. Invoke explicitly with `/a-dictionary-of-color-combinations`, or just ask for colors.
 
-**Other agents** that support the `SKILL.md` format: clone the folder into that agent's skills directory.
+**Claude app (claude.ai):** download [a-dictionary-of-color-combinations.zip](https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations/releases/latest/download/a-dictionary-of-color-combinations.zip) and upload it as a skill.
+
+**Other agents** that support the `SKILL.md` format: unzip the same archive into that agent's skills directory.
+
+## Repository layout
+
+```
+a-dictionary-of-color-combinations/   the skill (this is what gets installed)
+  SKILL.md                            instructions for the agent
+  colors.md                           index of all 159 colors → combination numbers
+  set-01.md … set-10.md               the 348 combinations, #1–#348, colors in original order
+docs/                                 the gallery website (GitHub Pages)
+```
+
+The agent reads only `SKILL.md` up front and opens the color index or a single set on demand, so the full dictionary never has to sit in context.
 
 ## Usage examples
 

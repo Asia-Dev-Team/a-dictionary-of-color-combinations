@@ -10,7 +10,7 @@ description: A Dictionary of Color Combinations, Sanzo Wada's — 348 ready-made
 ## Files
 - [colors.md](colors.md) — index: all 159 colors with HEX and the combination numbers each one appears in. Start here when a source color is given.
 - set-01…set-10.md — the combinations themselves (list below). Open only the set you need.
-- `gallery.html` — visual gallery of all 348 combinations for humans: search by number, name or HEX, filter by color count, find combinations nearest to a color, click to copy HEX. Path: `~/.claude/skills/a-dictionary-of-color-combinations/gallery.html`. Anchors open a specific view: `gallery.html#154` — one combination, `gallery.html#0D75FF` — nearest to a color.
+- Online gallery for humans: https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html — all 348 combinations as swatches: search by number, name or HEX, filter by color count, find combinations nearest to a color, click to copy HEX. Anchors open a specific view: `https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html#154` — one combination, `https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html#0D75FF` — nearest to a color.
 
 ## How to choose
 - **A color is given** (brand, logo, photo): find the closest HEX in colors.md, take its combination numbers, open the matching sets. State how far the source color is from the match.
@@ -20,7 +20,7 @@ description: A Dictionary of Color Combinations, Sanzo Wada's — 348 ready-made
 
 ## How to deliver
 1. Number and colors: "#154: Carmine `#D60036` → Yellow `#FFFF00` → Blue `#0D75FF`" — every color with name and HEX.
-2. Show the colors visually if the environment allows (swatches); otherwise link to `gallery.html#<number>`.
+2. Show the colors visually if the environment allows (swatches); otherwise link to `https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html#<number>`.
 3. Assign roles for the task: background, primary, accent, text. The dictionary does not define roles — this is your suggestion, say so.
 4. Text on color: check WCAG contrast (normal text ≥ 4.5:1, large text ≥ 3:1). If it falls short, use black or white text.
 5. Format — whatever is requested (CSS variables, Tailwind, JSON, SCSS, a list for Figma, etc.). If none is requested, a plain HEX list.
