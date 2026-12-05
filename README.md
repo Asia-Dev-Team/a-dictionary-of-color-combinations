@@ -8,15 +8,28 @@ Visual companion for humans: [the gallery](https://asia-dev-team.github.io/a-dic
 
 ## Install the skill
 
-Only the skill folder is installed — nothing from the website.
+**Claude Code — as a plugin** (recommended: updates come with `/plugin update`, or turn on auto-update for the marketplace in `/plugin` → Marketplaces). Run inside Claude Code:
 
-**Claude Code** (personal skill, available in all projects):
+```
+/plugin marketplace add Asia-Dev-Team/a-dictionary-of-color-combinations
+/plugin install color-combinations@asia-dev-team
+```
+
+On Claude Code 2.1.275 or later this also works in one step:
+
+```
+/plugin install color-combinations --marketplace Asia-Dev-Team/a-dictionary-of-color-combinations
+```
+
+The skill is then available as `/color-combinations:a-dictionary-of-color-combinations`, or just ask for colors.
+
+**Claude Code — as a personal skill** (no plugin, only the skill folder):
 
 ```bash
 curl -fsSL -o skill.zip https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations/releases/latest/download/a-dictionary-of-color-combinations.zip && unzip -o skill.zip -d ~/.claude/skills && rm skill.zip
 ```
 
-Start a new session — skills load at session start. Invoke explicitly with `/a-dictionary-of-color-combinations`, or just ask for colors.
+Start a new session — skills load at session start. Invoke with `/a-dictionary-of-color-combinations`, or just ask for colors. Use one way or the other, not both.
 
 **Claude app (claude.ai):** download [a-dictionary-of-color-combinations.zip](https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations/releases/latest/download/a-dictionary-of-color-combinations.zip) and upload it as a skill.
 
@@ -25,11 +38,14 @@ Start a new session — skills load at session start. Invoke explicitly with `/a
 ## Repository layout
 
 ```
-a-dictionary-of-color-combinations/   the skill (this is what gets installed)
-  SKILL.md                            instructions for the agent
-  colors.md                           index of all 159 colors → combination numbers
-  set-01.md … set-10.md               the 348 combinations, #1–#348, colors in original order
-docs/                                 the gallery website (GitHub Pages)
+.claude-plugin/marketplace.json          Claude Code marketplace "asia-dev-team"
+plugins/color-combinations/              the plugin
+  .claude-plugin/plugin.json             plugin manifest
+  skills/a-dictionary-of-color-combinations/   the skill (this is what the zip contains)
+    SKILL.md                             instructions for the agent
+    colors.md                            index of all 159 colors → combination numbers
+    set-01.md … set-10.md                the 348 combinations, #1–#348, colors in original order
+docs/                                    the gallery website (GitHub Pages)
 ```
 
 The agent reads only `SKILL.md` up front and opens the color index or a single set on demand, so the full dictionary never has to sit in context.

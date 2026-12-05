@@ -1,0 +1,15 @@
+{
+  "name": "asia-dev-team",
+  "description": "Claude Code plugins by Asia Dev Team",
+  "owner": {
+    "name": "Asia Dev Team",
+    "url": "https://github.com/Asia-Dev-Team"
+  },
+  "plugins": [
+    {
+      "name": "color-combinations",
+      "source": "./plugins/color-combinations",
+      "description": "AI agent skill: Sanzo Wada's A Dictionary of Color Combinations — 348 palettes of 2–4 colors."
+    }
+  ]
+}
