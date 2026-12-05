@@ -1,5 +1,7 @@
 # A Dictionary of Color Combinations — Sanzo Wada's
 
+[![A Dictionary of Color Combinations](og-image.png)](https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html)
+
 348 color combinations (2, 3 and 4 colors) from Sanzo Wada's *A Dictionary of Color Combinations*, packaged as an **agent skill** plus a **visual gallery**.
 
 **Gallery:** https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html
@@ -11,6 +13,7 @@
 | `SKILL.md` | Instructions for the agent: how to pick, combine and deliver colors |
 | `colors.md` | Index of all 159 colors: name, HEX, and the combinations each appears in |
 | `set-01.md` … `set-10.md` | The 348 combinations, numbered #1–#348, colors in original order (left → right) |
+| `index.html`, `favicon.svg`, `apple-touch-icon.png`, `og-image.png` | Site root redirect, icons and link preview image for the gallery |
 | `gallery.html` | Standalone page: search by number, name or HEX, filter by color count, find combinations nearest to any color, click a swatch to copy its HEX |
 
 The agent reads only `SKILL.md` up front and opens the color index or a single set on demand, so the full dictionary never has to sit in context.
