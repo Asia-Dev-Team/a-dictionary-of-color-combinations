@@ -1,5 +1,6 @@
 {
   "name": "color-combinations",
+  "displayName": "A Dictionary of Color Combinations",
   "version": "1.0.0",
   "description": "AI agent skill: Sanzo Wada's A Dictionary of Color Combinations — 348 palettes of 2–4 colors for picking colors for any design or brand.",
   "author": {
@@ -9,8 +10,16 @@
   "homepage": "https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html",
   "repository": "https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations",
   "license": "MIT",
-  "keywords": ["color", "palette", "color-combinations", "sanzo-wada", "design"],
+  "keywords": [
+    "color",
+    "palette",
+    "color-combinations",
+    "sanzo-wada",
+    "design"
+  ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations#readme",
-  "supportUrl": "https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations/issues"
+  "supportUrl": "https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations/issues",
+  "privacyPolicyUrl": "https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations/blob/main/LICENSE"
 }
