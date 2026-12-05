@@ -1,6 +1,6 @@
 ---
 name: a-dictionary-of-color-combinations
-description: Sanzo Wada's A Dictionary of Color Combinations: 348 palettes of 2–4 colors (HEX). Use to pick colors or a palette for any design, or to find what goes with a given color.
+description: "Sanzo Wada's A Dictionary of Color Combinations: 348 palettes of 2–4 colors (HEX). Use to pick colors or a palette for any design, or to find what goes with a given color."
 ---
 
 # A Dictionary of Color Combinations — Sanzo Wada's
