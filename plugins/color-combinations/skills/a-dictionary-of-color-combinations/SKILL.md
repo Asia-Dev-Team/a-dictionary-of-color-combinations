@@ -5,12 +5,11 @@ description: "Sanzo Wada's A Dictionary of Color Combinations: 348 palettes of 2
 
 # A Dictionary of Color Combinations — Sanzo Wada's
 
-348 combinations from Sanzo Wada's dictionary (verified against sanzo-wada.dmbk.io). Numbers #1–#348 run through all sets.
+348 combinations from Sanzo Wada's dictionary (verified against Dain Blodorn's sanzo-wada color dataset). Numbers #1–#348 run through all sets.
 
 ## Files
 - [colors.md](colors.md) — index: all 159 colors with HEX and the combination numbers each one appears in. Start here when a source color is given.
 - set-01…set-10.md — the combinations themselves (list below). Open only the set you need.
-- Online gallery for humans: https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html — all 348 combinations as swatches: search by number, name or HEX, filter by color count, find combinations nearest to a color, click to copy HEX. Anchors open a specific view: `https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html#154` — one combination, `https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html#0D75FF` — nearest to a color.
 
 ## How to choose
 - **A color is given** (brand, logo, photo): find the closest HEX in colors.md, take its combination numbers, open the matching sets. State how far the source color is from the match.
@@ -20,7 +19,7 @@ description: "Sanzo Wada's A Dictionary of Color Combinations: 348 palettes of 2
 
 ## How to deliver
 1. Number and colors: "#154: Carmine `#D60036` → Yellow `#FFFF00` → Blue `#0D75FF`" — every color with name and HEX.
-2. Show the colors visually if the environment allows (swatches); otherwise link to `https://asia-dev-team.github.io/a-dictionary-of-color-combinations/gallery.html#<number>`.
+2. Show the colors visually if the environment allows (a row of swatches, e.g. as HTML or SVG); otherwise list the HEX values on their own so they are easy to copy.
 3. Assign roles for the task: background, primary, accent, text. The dictionary does not define roles — this is your suggestion, say so.
 4. Text on color: check WCAG contrast (normal text ≥ 4.5:1, large text ≥ 3:1). If it falls short, use black or white text.
 5. Format — whatever is requested (CSS variables, Tailwind, JSON, SCSS, a list for Figma, etc.). If none is requested, a plain HEX list.
